@@ -1,0 +1,70 @@
+body {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(to right, #ffecd2, #fcb69f);
+}
+
+.container {
+  text-align: center;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  width: 350px;
+}
+
+.character {
+  width: 150px;
+  margin-bottom: 20px;
+  animation: float 2s infinite ease-in-out;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+h1 {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.buttons button {
+  font-size: 1rem;
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#yesBtn {
+  background: #4CAF50;
+  color: white;
+}
+
+#yesBtn:hover {
+  background: #45a049;
+}
+
+#noBtn {
+  background: #f44336;
+  color: white;
+}
+
+#noBtn:hover {
+  background: #e53935;
+}
+
+#response {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  color: #555;
+}
